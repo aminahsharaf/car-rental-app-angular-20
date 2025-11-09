@@ -1,0 +1,33 @@
+ <div class="parent">
+ <div class="login-box">
+    <h3 class="text-center login-title mb-4">
+      <i class="fa fa-user-circle fa-lg"></i> Admin Login
+    </h3>
+
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Username</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="fa fa-user"></i></span>
+          <input [(ngModel)]="loginObj.username" name="username" type="text" class="form-control" placeholder="Enter username">
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label">Password</label>
+        <div class="input-group">
+          <span class="input-group-text"><i class="fa fa-lock"></i></span>
+          <input [(ngModel)]="loginObj.password" name="password" type="password" class="form-control" placeholder="Enter password">
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-custom w-100" (click)="onLogin()">
+        <i class="fa fa-sign-in"></i> Login
+      </button>
+
+      <p class="text-center mt-3">
+        <a href="#" class="text-decoration-none">Forgot password?</a>
+      </p>
+    </form>
+  </div>
+ </div>
